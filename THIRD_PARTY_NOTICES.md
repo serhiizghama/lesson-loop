@@ -2,7 +2,7 @@
 
 ## Microsoft Fluent Emoji
 
-Most vocabulary pictures of sixteen topics are rendered from
+Most vocabulary pictures of seventeen topics are rendered from
 [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (the *Color* SVGs, light
 skin tone for people), composed onto a 512×512 white square and saved as JPEG:
 
@@ -59,7 +59,8 @@ skin tone for people), composed onto a 512×512 white square and saved as JPEG:
   swimming), playing-soccer (goal net + soccer ball), taking-photos (camera with flash +
   tulip), gardening (potted plant + gloves), playing-the-piano (musical keyboard + musical
   note)
-- `public/pics/school/` — crayons (three crayons)
+- `public/pics/school-objects/` — school's pencil, pen, book, notebook, ruler, scissors, chair
+  and bag, with crayons (three crayons)
 
 Some of these are altered. The glass of milk is recoloured as water (`feelings/thirsty`,
 `opposites/cold`), as are single crayons, puzzle pieces and a pawn; the boy in `opposites/sad` has
@@ -73,7 +74,7 @@ These pictures beside them are the project's own drawings, not Microsoft's:
   above, below, inside, outside
 - `public/pics/opposites/` — long, short, clean, dirty
 - `public/pics/toys/` — doll, blocks, jump-rope
-- `public/pics/school/` — eraser, glue, desk
+- `public/pics/school-objects/` — eraser, glue, desk
 - `public/pics/actions/` — throw, catch
 
 They are used under the following license:

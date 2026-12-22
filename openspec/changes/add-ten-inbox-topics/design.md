@@ -65,6 +65,7 @@ Corrections, and the only places a gloss or sentence may differ from hers:
 | `transport` 🚌 | `first` 🚗 Transportation 1 · Cars and Trains | `more` 🚢 Transportation 2 · Boats and Taxis |
 | `opposites` 🐘 | `first` 🐘 Opposites 1 · Big and Small | `more` 📏 Opposites 2 · Long and Short |
 | `prepositions` 📦 | `first` 📦 Prepositions 1 · In, On, Under | `more` 🌳 Prepositions 2 · Between and Near |
+| `school-objects` ✏️ | `first` ✏️ School Objects 1 · Pencils and Books | `more` 🎒 School Objects 2 · Desk and Chair |
 | `hobbies` 🎨 | `first` 🎤 Hobbies 1 · Singing and Dancing | `more` 🚴 Hobbies 2 · Sports and Gardens |
 
 Topic titles are hers.
@@ -79,6 +80,7 @@ Topic titles are hers.
 | transport | `where`, `sort` by `way`, all items, `only: [more]` | `land` 🛣️ Land · `water` 🌊 Water (boat, ship) · `air` ☁️ Air (airplane, helicopter) |
 | opposites | `pairs`, `match`, `count: 6` | `left: en`, `right: tag:opp`, speak *{en} and {tag:opp}* |
 | prepositions | `do`, `tpr`, `{tag:do}` | in *Put your pencil in your bag!* · on *Put your pencil on your desk!* · under *Put your pencil under your chair!* · behind *Put your hands behind your back!* · in front of *Put your pencil in front of you!* · next to *Put your pencil next to your book!* · between *Put your pencil between two books!* · near *Put your pencil near your book!* · above *Hold your pencil above your head!* · below *Hold your pencil below your chin!* · inside *Put your pencil inside your pencil case!* · outside *Put your pencil outside your bag!* |
+| school-objects | `find`, `tpr` | *Show me your {en}!* |
 | hobbies | `prefer`, `prefer`, 4 rounds | *I like {en} more than {other}.* |
 
 **Rejected: `memory` for opposites.** The board would hold two cards reading *big* that are not
@@ -95,14 +97,15 @@ prompt can offer both, at any size, and the whole topic still asks for all twelv
 **Rejected: one block with `select: new`.** At the whole size it offers *in* beside *inside*.
 **Rejected: making `only` exclude blocks from the whole topic.** Older topics rely on the rule.
 
-### D179: School's third part
+### D179: School Objects is a topic of its own
 
-`supplies`, *School 3 · On My Desk*, 🖍️: eraser, glue, desk, crayons, in School's own style
-(kana glosses, tags `s`, `sj`, `say`) plus `gap`. Her sentences; the Japanese ones are ours.
-Existing items and blocks do not change, except that `pairs` (5 pairs) becomes
-`only: [things, classroom]`, joined by `pairs-supplies` (`only: [supplies]`, 4 pairs). A `gap`
-block, as in D175, follows `build` with `only: [supplies]`. Both new blocks list the four words,
-because the whole topic plays them too and the ten older words have no `gap`.
+All twelve of her words, in her two halves, with the common sequence of D175. Eight of them are also
+in School; the teacher asked for this lesson, and a child who opens it should find the lesson she
+wrote. School keeps its ten words and two parts. `scissors` and `crayons` are plural, `glue` takes no
+article. Pictures are School's own where the word is the same (`bag` serves *school bag*).
+
+**Rejected, after being shipped once: the four new words as School's third part.** It avoided
+repeating eight words, but her lesson could not be found under its name, and it was not whole.
 
 ### D180: Pictures
 
@@ -121,4 +124,4 @@ placed is the same strong colour in all twelve, so the eye goes to where it is.
 
 - **[Romaji, corrected glosses, drawn pictures and themed exercises are ours.]** → Listed for her
   review at hand-off.
-- **[Twenty-three topics on the home screen.]** → Checked on screen at assembly.
+- **[Twenty-four topics on the home screen.]** → Checked on screen at assembly.

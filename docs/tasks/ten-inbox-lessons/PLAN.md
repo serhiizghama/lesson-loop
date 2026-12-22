@@ -16,7 +16,7 @@ the three questions differ. Each page has 12 words in two halves of 6.
 | 03 | Action Words | new topic `actions` | none |
 | 04 | Daily Routines | new topic `routines` | none |
 | 05 | Toys & Games | new topic `toys` | none |
-| 06 | School Objects | **third part of the existing `school`** (Q1) | 8 of 12 |
+| 06 | School Objects | new topic `school-objects`, all twelve words (first shipped as a part of School) | 8 of 12 |
 | 07 | Transportation | new topic `transport` | none |
 | 08 | Opposites | new topic `opposites` | hot, cold (in Weather) |
 | 09 | Prepositions of Place | new topic `prepositions` | none |

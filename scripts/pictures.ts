@@ -335,10 +335,18 @@ const SUBJECTS: Record<string, Recipe> = {
   'hobbies/gardening': { subject: 'one simple scene made of: potted plant, gloves' },
   'hobbies/playing-the-piano': { subject: 'one simple scene made of: musical keyboard, musical note' },
 
-  'school/eraser': { subject: 'one white eraser in a blue sleeve, with a few rubbings' },
-  'school/glue': { subject: 'one glue stick with its cap off' },
-  'school/desk': { subject: 'one wooden desk with two drawers' },
-  'school/crayons': { subject: 'one crayon' },
+  'school-objects/pencil': { subject: 'one yellow pencil, sharpened' },
+  'school-objects/pen': { subject: 'one blue ballpoint pen with its clip' },
+  'school-objects/book': { subject: 'one open book, seen from the front' },
+  'school-objects/notebook': { subject: 'one closed notebook with a plain label and no writing' },
+  'school-objects/eraser': { subject: 'one white eraser in a blue sleeve, with a few rubbings' },
+  'school-objects/ruler': { subject: 'one straight ruler with tick marks and no numbers' },
+  'school-objects/school-bag': { subject: 'one red school backpack' },
+  'school-objects/scissors': { subject: 'one pair of scissors with round red handles' },
+  'school-objects/glue': { subject: 'one glue stick with its cap off' },
+  'school-objects/desk': { subject: 'one wooden desk with two drawers' },
+  'school-objects/chair': { subject: 'one plain wooden chair, seen from the front' },
+  'school-objects/crayons': { subject: 'one crayon' },
 }
 
 /**

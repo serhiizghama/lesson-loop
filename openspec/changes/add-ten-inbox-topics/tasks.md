@@ -39,3 +39,9 @@
 failed request, no broken picture, no overflow. Five rooms with a teacher and a student stayed in
 step on every slide. With 23 topics the home list is taller than the window and the version line lay
 over the cards; it now has the page's own background.
+
+## 5. School Objects as its own topic
+
+- [x] 5.1 `lessons/school-objects.json` with all twelve words; `lessons/school.json` back to what it was.
+- [x] 5.2 Pictures, recipes, clips, notices.
+- [x] 5.3 The gate, a walk of all sizes of both topics, and a room.

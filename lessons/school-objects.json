@@ -1,0 +1,310 @@
+{
+  "id": "school-objects",
+  "title": "School Objects",
+  "emoji": "✏️",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "School Objects 1 · Pencils and Books",
+      "emoji": "✏️",
+      "items": [
+        "pencil",
+        "pen",
+        "book",
+        "notebook",
+        "eraser",
+        "ruler"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "School Objects 2 · Desk and Chair",
+      "emoji": "🎒",
+      "items": [
+        "school-bag",
+        "scissors",
+        "glue",
+        "desk",
+        "chair",
+        "crayons"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "pencil",
+      "en": "pencil",
+      "emoji": "✏️",
+      "l1": {
+        "word": "鉛筆",
+        "romaji": "enpitsu"
+      },
+      "example": "I have a yellow pencil.",
+      "tags": {
+        "s": "I have a yellow pencil.",
+        "gap": "I have a yellow ____."
+      }
+    },
+    {
+      "id": "pen",
+      "en": "pen",
+      "emoji": "🖊️",
+      "l1": {
+        "word": "ペン",
+        "romaji": "pen"
+      },
+      "example": "I write with a blue pen.",
+      "tags": {
+        "s": "I write with a blue pen.",
+        "gap": "I write with a blue ____."
+      }
+    },
+    {
+      "id": "book",
+      "en": "book",
+      "emoji": "📘",
+      "l1": {
+        "word": "本",
+        "romaji": "hon"
+      },
+      "example": "This is my English book.",
+      "tags": {
+        "s": "This is my English book.",
+        "gap": "This is my English ____."
+      }
+    },
+    {
+      "id": "notebook",
+      "en": "notebook",
+      "emoji": "📓",
+      "l1": {
+        "word": "ノート",
+        "romaji": "nooto"
+      },
+      "example": "My notebook is on the desk.",
+      "tags": {
+        "s": "My notebook is on the desk.",
+        "gap": "My ____ is on the desk."
+      }
+    },
+    {
+      "id": "eraser",
+      "en": "eraser",
+      "emoji": "🩷",
+      "l1": {
+        "word": "消しゴム",
+        "romaji": "keshigomu"
+      },
+      "example": "I need an eraser.",
+      "tags": {
+        "s": "I need an eraser.",
+        "gap": "I need an ____."
+      }
+    },
+    {
+      "id": "ruler",
+      "en": "ruler",
+      "emoji": "📏",
+      "l1": {
+        "word": "定規",
+        "romaji": "jougi"
+      },
+      "example": "My ruler is long.",
+      "tags": {
+        "s": "My ruler is long.",
+        "gap": "My ____ is long."
+      }
+    },
+    {
+      "id": "school-bag",
+      "en": "school bag",
+      "emoji": "🎒",
+      "l1": {
+        "word": "通学かばん",
+        "romaji": "tsuugaku kaban"
+      },
+      "example": "My school bag is heavy.",
+      "tags": {
+        "s": "My school bag is heavy.",
+        "gap": "My ____ is heavy."
+      }
+    },
+    {
+      "id": "scissors",
+      "en": "scissors",
+      "emoji": "✂️",
+      "plural": true,
+      "l1": {
+        "word": "はさみ",
+        "romaji": "hasami"
+      },
+      "example": "I use scissors carefully.",
+      "tags": {
+        "s": "I use scissors carefully.",
+        "gap": "I use ____ carefully."
+      }
+    },
+    {
+      "id": "glue",
+      "en": "glue",
+      "emoji": "🧴",
+      "article": "none",
+      "l1": {
+        "word": "のり",
+        "romaji": "nori"
+      },
+      "example": "I use glue for my project.",
+      "tags": {
+        "s": "I use glue for my project.",
+        "gap": "I use ____ for my project."
+      }
+    },
+    {
+      "id": "desk",
+      "en": "desk",
+      "emoji": "🪑",
+      "l1": {
+        "word": "机",
+        "romaji": "tsukue"
+      },
+      "example": "My book is on the desk.",
+      "tags": {
+        "s": "My book is on the desk.",
+        "gap": "My book is on the ____."
+      }
+    },
+    {
+      "id": "chair",
+      "en": "chair",
+      "emoji": "💺",
+      "l1": {
+        "word": "椅子",
+        "romaji": "isu"
+      },
+      "example": "I sit on my chair.",
+      "tags": {
+        "s": "I sit on my chair.",
+        "gap": "I sit on my ____."
+      }
+    },
+    {
+      "id": "crayons",
+      "en": "crayons",
+      "emoji": "🖍️",
+      "plural": true,
+      "l1": {
+        "word": "クレヨン",
+        "romaji": "kureyon"
+      },
+      "example": "I color the picture with crayons.",
+      "tags": {
+        "s": "I color the picture with crayons.",
+        "gap": "I color the picture with ____."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "What is in your school bag?",
+        "Which school object do you use every day?",
+        "What color is your notebook?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "find",
+      "type": "tpr",
+      "title": "🔍 Can You Find It?",
+      "hint": "Listen, find it near you, and hold it up or point to it!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "Show me your {en}!"
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can name the things you use at school!"
+    }
+  ]
+}

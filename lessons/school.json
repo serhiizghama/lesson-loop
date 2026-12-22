@@ -28,17 +28,6 @@
         "teacher",
         "clock"
       ]
-    },
-    {
-      "id": "supplies",
-      "title": "School 3 · On My Desk",
-      "emoji": "🖍️",
-      "items": [
-        "eraser",
-        "glue",
-        "desk",
-        "crayons"
-      ]
     }
   ],
   "items": [
@@ -192,72 +181,6 @@
         "sj": "とけいがみえます。",
         "say": "Say \"clock\" very quietly. Now very loudly!"
       }
-    },
-    {
-      "id": "eraser",
-      "en": "eraser",
-      "emoji": "🩷",
-      "l1": {
-        "word": "けしゴム",
-        "romaji": "keshigomu"
-      },
-      "example": "I need an eraser.",
-      "tags": {
-        "s": "I need an eraser.",
-        "sj": "けしゴムがいります。",
-        "say": "Ask your teacher: \"What is this?\" Then answer: \"eraser\".",
-        "gap": "I need an ____."
-      }
-    },
-    {
-      "id": "glue",
-      "en": "glue",
-      "emoji": "🧴",
-      "article": "none",
-      "l1": {
-        "word": "のり",
-        "romaji": "nori"
-      },
-      "example": "I use glue for my project.",
-      "tags": {
-        "s": "I use glue for my project.",
-        "sj": "こうさくにのりをつかいます。",
-        "say": "Make your own sentence with \"glue\".",
-        "gap": "I use ____ for my project."
-      }
-    },
-    {
-      "id": "desk",
-      "en": "desk",
-      "emoji": "🪑",
-      "l1": {
-        "word": "つくえ",
-        "romaji": "tsukue"
-      },
-      "example": "My book is on the desk.",
-      "tags": {
-        "s": "My book is on the desk.",
-        "sj": "わたしのほんはつくえのうえにあります。",
-        "say": "Point to something like this, or draw it in the air. Say \"desk\".",
-        "gap": "My book is on the ____."
-      }
-    },
-    {
-      "id": "crayons",
-      "en": "crayons",
-      "emoji": "🖍️",
-      "plural": true,
-      "l1": {
-        "word": "クレヨン",
-        "romaji": "kureyon"
-      },
-      "example": "I color the picture with crayons.",
-      "tags": {
-        "s": "I color the picture with crayons.",
-        "sj": "クレヨンでえにいろをぬります。",
-        "say": "Say \"crayons\" three times!",
-        "gap": "I color the picture with ____."
-      }
     }
   ],
   "blocks": [
@@ -290,37 +213,12 @@
       "type": "match",
       "title": "🎯 Match It",
       "hint": "Tap a word, then tap its picture.",
-      "only": [
-        "things",
-        "classroom"
-      ],
       "items": {
         "select": "new"
       },
       "left": "en",
       "right": "emoji",
       "count": 5
-    },
-    {
-      "id": "pairs-supplies",
-      "type": "match",
-      "title": "🎯 Match It",
-      "hint": "Tap a word, then tap its picture.",
-      "only": [
-        "supplies"
-      ],
-      "items": {
-        "select": "ids",
-        "ids": [
-          "eraser",
-          "glue",
-          "desk",
-          "crayons"
-        ]
-      },
-      "left": "en",
-      "right": "emoji",
-      "count": 4
     },
     {
       "id": "spell",
@@ -355,29 +253,6 @@
         "select": "new"
       },
       "template": "{tag:s}"
-    },
-    {
-      "id": "gap",
-      "type": "quiz",
-      "title": "✏️ Complete the Sentence",
-      "hint": "Look at the picture and read the sentence. Tap the missing word.",
-      "only": [
-        "supplies"
-      ],
-      "items": {
-        "select": "ids",
-        "ids": [
-          "eraser",
-          "glue",
-          "desk",
-          "crayons"
-        ]
-      },
-      "ask": "tag:gap",
-      "show": "en",
-      "count": 4,
-      "picture": true,
-      "speak": "{tag:s}"
     },
     {
       "id": "say",
