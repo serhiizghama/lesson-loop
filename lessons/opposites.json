@@ -1,0 +1,334 @@
+{
+  "id": "opposites",
+  "title": "Opposites",
+  "emoji": "🐘",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Opposites 1 · Big and Small",
+      "emoji": "🐘",
+      "items": [
+        "big",
+        "small",
+        "hot",
+        "cold",
+        "fast",
+        "slow"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Opposites 2 · Long and Short",
+      "emoji": "📏",
+      "items": [
+        "long",
+        "short",
+        "happy",
+        "sad",
+        "clean",
+        "dirty"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "big",
+      "en": "big",
+      "emoji": "🐘",
+      "article": "none",
+      "l1": {
+        "word": "大きい",
+        "romaji": "ookii"
+      },
+      "example": "The elephant is big.",
+      "tags": {
+        "s": "The elephant is big.",
+        "gap": "The elephant is ____.",
+        "opp": "small"
+      }
+    },
+    {
+      "id": "small",
+      "en": "small",
+      "emoji": "🐭",
+      "article": "none",
+      "l1": {
+        "word": "小さい",
+        "romaji": "chiisai"
+      },
+      "example": "The mouse is small.",
+      "tags": {
+        "s": "The mouse is small.",
+        "gap": "The mouse is ____.",
+        "opp": "big"
+      }
+    },
+    {
+      "id": "hot",
+      "en": "hot",
+      "emoji": "🔥",
+      "article": "none",
+      "l1": {
+        "word": "暑い／熱い",
+        "romaji": "atsui"
+      },
+      "example": "The soup is hot.",
+      "tags": {
+        "s": "The soup is hot.",
+        "gap": "The soup is ____.",
+        "opp": "cold"
+      }
+    },
+    {
+      "id": "cold",
+      "en": "cold",
+      "emoji": "🧊",
+      "article": "none",
+      "l1": {
+        "word": "寒い／冷たい",
+        "romaji": "samui / tsumetai"
+      },
+      "example": "The water is cold.",
+      "tags": {
+        "s": "The water is cold.",
+        "gap": "The water is ____.",
+        "opp": "hot"
+      }
+    },
+    {
+      "id": "fast",
+      "en": "fast",
+      "emoji": "🐆",
+      "article": "none",
+      "l1": {
+        "word": "速い",
+        "romaji": "hayai"
+      },
+      "example": "The cheetah is fast.",
+      "tags": {
+        "s": "The cheetah is fast.",
+        "gap": "The cheetah is ____.",
+        "opp": "slow"
+      }
+    },
+    {
+      "id": "slow",
+      "en": "slow",
+      "emoji": "🐢",
+      "article": "none",
+      "l1": {
+        "word": "遅い",
+        "romaji": "osoi"
+      },
+      "example": "The turtle is slow.",
+      "tags": {
+        "s": "The turtle is slow.",
+        "gap": "The turtle is ____.",
+        "opp": "fast"
+      }
+    },
+    {
+      "id": "long",
+      "en": "long",
+      "emoji": "📏",
+      "article": "none",
+      "l1": {
+        "word": "長い",
+        "romaji": "nagai"
+      },
+      "example": "The snake is long.",
+      "tags": {
+        "s": "The snake is long.",
+        "gap": "The snake is ____.",
+        "opp": "short"
+      }
+    },
+    {
+      "id": "short",
+      "en": "short",
+      "emoji": "📐",
+      "article": "none",
+      "l1": {
+        "word": "短い",
+        "romaji": "mijikai"
+      },
+      "example": "My pencil is short.",
+      "tags": {
+        "s": "My pencil is short.",
+        "gap": "My pencil is ____.",
+        "opp": "long"
+      }
+    },
+    {
+      "id": "happy",
+      "en": "happy",
+      "emoji": "😄",
+      "article": "none",
+      "l1": {
+        "word": "うれしい",
+        "romaji": "ureshii"
+      },
+      "example": "The girl is happy.",
+      "tags": {
+        "s": "The girl is happy.",
+        "gap": "The girl is ____.",
+        "opp": "sad"
+      }
+    },
+    {
+      "id": "sad",
+      "en": "sad",
+      "emoji": "😢",
+      "article": "none",
+      "l1": {
+        "word": "悲しい",
+        "romaji": "kanashii"
+      },
+      "example": "The boy is sad.",
+      "tags": {
+        "s": "The boy is sad.",
+        "gap": "The boy is ____.",
+        "opp": "happy"
+      }
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "emoji": "🧼",
+      "article": "none",
+      "l1": {
+        "word": "きれいな",
+        "romaji": "kireina"
+      },
+      "example": "My room is clean.",
+      "tags": {
+        "s": "My room is clean.",
+        "gap": "My room is ____.",
+        "opp": "dirty"
+      }
+    },
+    {
+      "id": "dirty",
+      "en": "dirty",
+      "emoji": "🟤",
+      "article": "none",
+      "l1": {
+        "word": "汚い",
+        "romaji": "kitanai"
+      },
+      "example": "My shoes are dirty.",
+      "tags": {
+        "s": "My shoes are dirty.",
+        "gap": "My shoes are ____.",
+        "opp": "clean"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "Is an elephant big or small?",
+        "Is ice hot or cold?",
+        "Can you think of two things that are different?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "pairs",
+      "type": "match",
+      "title": "↔️ Find the Opposite",
+      "hint": "Tap a word, then tap its opposite.",
+      "items": {
+        "select": "new"
+      },
+      "left": "en",
+      "right": "tag:opp",
+      "count": 6,
+      "speak": "{en} and {tag:opp}"
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can say the opposite!"
+    }
+  ]
+}

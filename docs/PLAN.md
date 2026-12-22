@@ -447,6 +447,15 @@ her page (D-66). Clothes, At Home, School and Weather each gain it after Match I
 topic does yet (D-67). With this, every exercise of her four pages plays. No new picture or
 recording was needed: the words were already there.
 
+**Her twelve-word pages — `add-pictured-quiz` and `add-ten-inbox-topics`.** The teacher sent ten
+more pages, one template filled ten times: twelve words in two halves of six. Nine are new
+topics: Greetings, Feelings, Action Words, Daily Routines, Toys, Transportation, Opposites,
+Prepositions and Hobbies. The tenth, School Objects, repeats eight words of School, so its four
+new ones are School's third part (D-69). Everything on her pages plays on existing blocks except
+the typed answer (D-70). The one addition to the engine is a picture beside a quiz's prompt,
+because *I can ____ fast* has more than one right answer without it. Each new topic also has one
+themed exercise of ours (D-71). Decisions D-68…D-73.
+
 **Phase 2 — the mechanics her dialogues need**, not yet planned, ranked by how many of her
 lessons each serves against its cost: `ask` (a yes/no question with an optional right
 answer — four lessons), `secret` (Guess My Secret — three), `reveal` (the blurred guess —
@@ -558,3 +567,9 @@ technical decisions `Dn`, without the hyphen; the two sequences are separate.
 | D-65 | **A picture may correct her page when her emoji teaches the wrong thing.** Her fridge is an ice cube, because Unicode has no fridge, so it is the one drawing of ours in a Fluent topic. Her garden is the park's tree, so it gains tulips. Shoes and boots show two, because the word is plural, as Fruit's pictures already do. Her neutral teacher becomes a woman, because the sentence says "She". Her words and sentences are unchanged | 2026-11-07 |
 | D-66 | **Spell it takes letters in order and refuses a wrong one where it stands; this closes D-62.** Her page takes letters in any order, checks a full attempt, wipes it if it is wrong, and offers an undo. Wiping an attempt removes progress already earned, which no exercise here may do, and it would make this the one tile exercise that behaves differently. The cost is real and is accepted knowingly: a tile-by-tile hint is easier than holding the whole word in mind. It is hers to reverse, and reversing it changes the block's logic and view, not the lessons | 2026-11-07 |
 | D-67 | **Only her four object-word topics spell, until she asks for more.** Some of the others have words that cannot be spelled as tiles (*ice cream*), and some are built around another skill (colours, numbers). Adding it to a topic is one block in its file | 2026-11-07 |
+| D-68 | **A sitting is at most six words, because hers now are.** The five of D-36 came from her own earlier halves, not from a principle, and her new pages teach six to a half. Splitting twelve into three fours was rejected: it breaks up halves she drew. Existing topics do not change | 2026-12-22 |
+| D-69 | **School Objects is a third part of School, not a topic.** Eight of its twelve words are already there (hers is *school bag* where School has *bag*). A second topic would put two nearly equal cards on the home screen and teach the same words twice. The part teaches eraser, glue, desk and crayons with her sentences; their Japanese sentences are ours | 2026-12-22 |
+| D-70 | **Make it about YOU is spoken, never typed.** Her page has a text box that praises anything longer than four letters. The app holds nothing a student writes (D-52), and her own instruction is to say it aloud: the child hears the model and says their own, and the teacher judges it | 2026-12-22 |
+| D-71 | **Each new topic has one themed exercise that is not on her page.** Ten pages of one template would be ten identical lessons. Feelings are shown on the face, actions done, opposites matched, transport sorted by land, water and air. All are existing blocks, and removing one is deleting one block | 2026-12-22 |
+| D-72 | **Prepositions are asked one half at a time, even in the whole topic.** *In* and *inside*, *on* and *above*, *under* and *below*, *next to* and *near* fit the same picture and the same sentence, so offering both would refuse a right answer. Each pair falls into different halves, so a round per half asks all twelve and never offers both. They are drawn as scenes, because her emoji show a thing (a chair for *under*) and not a place | 2026-12-22 |
+| D-73 | **Five of her glosses and sentences are corrected.** *Good afternoon* and *painting* had the same Japanese as *hello* and *drawing*, so a right match could be refused. *You're welcome*, *how are you?* and *playing the piano* had a sentence with nothing to complete. Everything else is hers, word for word, checked by script | 2026-12-22 |

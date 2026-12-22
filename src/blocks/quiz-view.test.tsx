@@ -17,6 +17,8 @@ const lesson = testLesson()
 const asked = lesson.blocks.find((b) => b.type === 'quiz') as BlockOf<'quiz'>
 /** The same exercise the other way round: the picture asks and the words answer (D116). */
 const named: BlockOf<'quiz'> = { ...asked, ask: 'emoji', show: 'en' }
+/** A text settled by the picture above it, over choices of words (D173). */
+const pictured: BlockOf<'quiz'> = { ...asked, show: 'en', picture: true }
 
 function fakeSpeech(quiet: boolean): Speech {
   return {
@@ -63,6 +65,12 @@ function render(block: BlockOf<'quiz'>, speech: Speech, dispatch: (a: Action) =>
 }
 
 const buttons = () => [...container.querySelectorAll('button')]
+/** The asking side: the box above the choices. */
+const prompt = () => container.firstElementChild?.firstElementChild as HTMLElement
+/** Drawn as an image where the topic has one, and as its emoji where it does not (D94). */
+const showsPicture = (item: (typeof lesson.items)[number] | undefined) =>
+  prompt().querySelector('img') !== null ||
+  (prompt().textContent ?? '').includes(item?.emoji ?? 'no such item')
 const itemOf = (id: string | null) => lesson.items.find((i) => i.id === id)
 
 describe('the quiz', () => {
@@ -77,6 +85,38 @@ describe('the quiz', () => {
     const state = render(named, fakeSpeech(true))
     const choices = quizChoices(lesson, named, state, 4242)
     for (const choice of choices) expect(container.textContent).toContain(choice.en)
+  })
+
+  it('shows the picture with the prompt when the quiz declares it', () => {
+    const state = render(pictured, fakeSpeech(true))
+    const target = itemOf(quizTarget(state))
+    expect(prompt().textContent).toContain(target?.tags?.['sound'])
+    expect(showsPicture(target)).toBe(true)
+  })
+
+  it('shows only the text when the quiz declares no picture', () => {
+    const state = render({ ...pictured, picture: false }, fakeSpeech(true))
+    const target = itemOf(quizTarget(state))
+    expect(prompt().textContent).toBe(target?.tags?.['sound'])
+    expect(showsPicture(target)).toBe(false)
+  })
+
+  it('never names the item on the asking side, even to a screen reader', () => {
+    const state = render(pictured, fakeSpeech(true))
+    const word = itemOf(quizTarget(state))?.en ?? ''
+    expect(word).not.toBe('')
+    expect(prompt().textContent?.toLowerCase()).not.toContain(word.toLowerCase())
+    for (const el of prompt().querySelectorAll('*')) {
+      expect(el.getAttribute('alt') ?? '').toBe('')
+      expect(el.getAttribute('aria-label')).toBeNull()
+      expect(el.getAttribute('title')).toBeNull()
+    }
+  })
+
+  it('says nothing over a pictured prompt before it is answered', () => {
+    const speech = fakeSpeech(false)
+    render(pictured, speech)
+    expect(speech.speak).not.toHaveBeenCalled()
   })
 
   it('leaves every choice tappable on a device with no sound', () => {

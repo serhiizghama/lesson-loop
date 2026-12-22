@@ -1,0 +1,346 @@
+{
+  "id": "greetings",
+  "title": "Greetings & Introductions",
+  "emoji": "👋",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "hello",
+      "title": "Greetings 1 · Hello and Goodbye",
+      "emoji": "👋",
+      "items": [
+        "hello",
+        "goodbye",
+        "good-morning",
+        "good-afternoon",
+        "good-evening",
+        "good-night"
+      ]
+    },
+    {
+      "id": "meeting",
+      "title": "Greetings 2 · Nice to Meet You",
+      "emoji": "🤝",
+      "items": [
+        "please",
+        "thank-you",
+        "youre-welcome",
+        "my-name-is",
+        "nice-to-meet-you",
+        "how-are-you"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "hello",
+      "en": "hello",
+      "emoji": "👋",
+      "article": "none",
+      "l1": {
+        "word": "こんにちは",
+        "romaji": "konnichiwa"
+      },
+      "example": "Hello! How are you?",
+      "tags": {
+        "s": "Hello! How are you?",
+        "gap": "____! How are you?"
+      }
+    },
+    {
+      "id": "goodbye",
+      "en": "goodbye",
+      "emoji": "👋",
+      "article": "none",
+      "l1": {
+        "word": "さようなら",
+        "romaji": "sayounara"
+      },
+      "example": "Goodbye! See you tomorrow.",
+      "tags": {
+        "s": "Goodbye! See you tomorrow.",
+        "gap": "____! See you tomorrow."
+      }
+    },
+    {
+      "id": "good-morning",
+      "en": "good morning",
+      "emoji": "🌅",
+      "article": "none",
+      "l1": {
+        "word": "おはようございます",
+        "romaji": "ohayou gozaimasu"
+      },
+      "example": "Good morning, Mom!",
+      "tags": {
+        "s": "Good morning, Mom!",
+        "gap": "____, Mom!"
+      }
+    },
+    {
+      "id": "good-afternoon",
+      "en": "good afternoon",
+      "emoji": "☀️",
+      "article": "none",
+      "l1": {
+        "word": "こんにちは（昼）",
+        "romaji": "konnichiwa"
+      },
+      "example": "Good afternoon, Teacher!",
+      "tags": {
+        "s": "Good afternoon, Teacher!",
+        "gap": "____, Teacher!"
+      }
+    },
+    {
+      "id": "good-evening",
+      "en": "good evening",
+      "emoji": "🌆",
+      "article": "none",
+      "l1": {
+        "word": "こんばんは",
+        "romaji": "konbanwa"
+      },
+      "example": "Good evening, everyone!",
+      "tags": {
+        "s": "Good evening, everyone!",
+        "gap": "____, everyone!"
+      }
+    },
+    {
+      "id": "good-night",
+      "en": "good night",
+      "emoji": "🌙",
+      "article": "none",
+      "l1": {
+        "word": "おやすみなさい",
+        "romaji": "oyasuminasai"
+      },
+      "example": "Good night. Sleep well!",
+      "tags": {
+        "s": "Good night. Sleep well!",
+        "gap": "____. Sleep well!"
+      }
+    },
+    {
+      "id": "please",
+      "en": "please",
+      "emoji": "🙏",
+      "article": "none",
+      "l1": {
+        "word": "お願いします",
+        "romaji": "onegai shimasu"
+      },
+      "example": "Can I have some water, please?",
+      "tags": {
+        "s": "Can I have some water, please?",
+        "gap": "Can I have some water, ____?"
+      }
+    },
+    {
+      "id": "thank-you",
+      "en": "thank you",
+      "emoji": "💛",
+      "article": "none",
+      "l1": {
+        "word": "ありがとう",
+        "romaji": "arigatou"
+      },
+      "example": "Thank you for helping me.",
+      "tags": {
+        "s": "Thank you for helping me.",
+        "gap": "____ for helping me."
+      }
+    },
+    {
+      "id": "youre-welcome",
+      "en": "you're welcome",
+      "emoji": "😊",
+      "article": "none",
+      "l1": {
+        "word": "どういたしまして",
+        "romaji": "dou itashimashite"
+      },
+      "example": "Thank you! You're welcome!",
+      "tags": {
+        "s": "Thank you! You're welcome!",
+        "gap": "Thank you! ____!"
+      }
+    },
+    {
+      "id": "my-name-is",
+      "en": "my name is",
+      "emoji": "🪪",
+      "article": "none",
+      "l1": {
+        "word": "私の名前は〜です",
+        "romaji": "watashi no namae wa … desu"
+      },
+      "example": "My name is Hana.",
+      "tags": {
+        "s": "My name is Hana.",
+        "gap": "____ Hana."
+      }
+    },
+    {
+      "id": "nice-to-meet-you",
+      "en": "nice to meet you",
+      "emoji": "🤝",
+      "article": "none",
+      "l1": {
+        "word": "はじめまして",
+        "romaji": "hajimemashite"
+      },
+      "example": "Nice to meet you, Ken!",
+      "tags": {
+        "s": "Nice to meet you, Ken!",
+        "gap": "____, Ken!"
+      }
+    },
+    {
+      "id": "how-are-you",
+      "en": "how are you?",
+      "emoji": "💬",
+      "article": "none",
+      "l1": {
+        "word": "元気ですか？",
+        "romaji": "genki desu ka"
+      },
+      "example": "How are you? I'm fine, thank you!",
+      "tags": {
+        "s": "How are you? I'm fine, thank you!",
+        "gap": "____ I'm fine, thank you!"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "How do you greet your teacher?",
+        "What do you say when you meet someone for the first time?",
+        "Can you introduce yourself in English?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "meet",
+      "type": "dialogue",
+      "title": "🤝 Meet a New Friend",
+      "hint": "One is Hana, one is Ken. Say hello, then swap!",
+      "only": [
+        "meeting"
+      ],
+      "items": {
+        "select": "ids",
+        "ids": [
+          "nice-to-meet-you"
+        ]
+      },
+      "roles": [
+        "Hana",
+        "Ken"
+      ],
+      "lines": [
+        {
+          "role": 0,
+          "text": "Hello! My name is Hana."
+        },
+        {
+          "role": 1,
+          "text": "Nice to meet you, Hana! My name is Ken."
+        },
+        {
+          "role": 0,
+          "text": "Nice to meet you, Ken! How are you?"
+        },
+        {
+          "role": 1,
+          "text": "I'm fine, thank you!"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can say hello and meet new friends!"
+    }
+  ]
+}

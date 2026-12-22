@@ -63,17 +63,22 @@ function die(message: string): never {
  * `say` accepts an unknown voice, exits 0 and quietly substitutes the default — so a typo
  * in LESSONLOOP_VOICE would otherwise produce a full set of clips in the wrong voice with
  * no indication. The only safe check is to ask for the list first.
+ *
+ * Returns the voice as this system lists it. Newer macOS lists "Samantha" as
+ * "Samantha (English (US))"; it is the same voice, so clips stay keyed by the short name and
+ * the ones already recorded stay valid.
  */
-function requireVoice(name: string): void {
+function requireVoice(name: string): string {
   const listed = spawnSync('say', ['-v', '?'], { encoding: 'utf8' })
   if (listed.error !== undefined || listed.status !== 0) {
     die(`cannot run \`say\` — clips can only be generated on macOS (design D54).`)
   }
   const names = listed.stdout
     .split('\n')
-    .map((row) => row.split(/\s{2,}/)[0]?.trim() ?? '')
+    .map((row) => /^(.+?)\s+[a-z]{2,3}[_-]\w+\s+#/.exec(row)?.[1] ?? '')
     .filter((n) => n.length > 0)
-  if (!names.includes(name)) {
+  const found = [name, `${name} (English (US))`].find((n) => names.includes(n))
+  if (found === undefined) {
     const english = names.filter((n) => /^[A-Z]/.test(n)).slice(0, 12).join(', ')
     die(
       `voice "${name}" is not installed.\n` +
@@ -82,6 +87,7 @@ function requireVoice(name: string): void {
         `    ${english}…`,
     )
   }
+  return found
 }
 
 /**
@@ -89,10 +95,10 @@ function requireVoice(name: string): void {
  * roughly five times the bytes (38 KB against 8 KB for the same sentence), because it
  * ignores the low bitrate that speech at 22 kHz mono is perfectly served by.
  */
-function synthesise(line: string, target: string): void {
+function synthesise(line: string, target: string, voice: string): void {
   const scratch = join(tmpdir(), `lessonloop-${process.pid}.aiff`)
   try {
-    const said = spawnSync('say', ['-v', VOICE, '-r', String(RATE), '-o', scratch, line])
+    const said = spawnSync('say', ['-v', voice, '-r', String(RATE), '-o', scratch, line])
     if (said.status !== 0) die(`\`say\` failed on ${JSON.stringify(line)}`)
 
     const converted = spawnSync('afconvert', [scratch, target, '-f', 'm4af', '-d', 'aac'])
@@ -137,11 +143,11 @@ function main(): void {
   if (missing.length === 0) {
     console.log(`  Every line already has a clip. Nothing to do.`)
   } else {
-    requireVoice(VOICE)
+    const voice = requireVoice(VOICE)
     console.log(`  Synthesising ${missing.length} clip(s) in "${VOICE}"…\n`)
     let done = 0
     for (const [line, id] of missing) {
-      synthesise(line, join(CLIPS, `${id}.m4a`))
+      synthesise(line, join(CLIPS, `${id}.m4a`), voice)
       done += 1
       console.log(`  ${String(done).padStart(4)}/${missing.length}  ${id}  ${JSON.stringify(line)}`)
     }

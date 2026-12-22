@@ -4,7 +4,7 @@ import { WHOLE, choicesOf, narrow } from '../src/shared/narrow'
 import type { Lesson } from '../src/shared/types'
 
 /**
- * A sitting is five words (spec: a lesson teaches one sitting's worth of vocabulary).
+ * A sitting is at most six words (spec: a lesson teaches one sitting's worth of vocabulary).
  *
  * This is the finding the teacher's own re-cut of Animals delivered — she took a
  * ten-word lesson and made two five-word lessons of it — and a rule written only in a
@@ -20,7 +20,11 @@ import type { Lesson } from '../src/shared/types'
  * child has met these words before, which is the decision this rule used to make for her.
  */
 
-const MAX_NEW_WORDS = 5
+/**
+ * The size of the teacher's own halves. It was five while hers were five; the pages she
+ * drew next teach six to a half, and the number follows her material (design D174).
+ */
+const MAX_NEW_WORDS = 6
 
 /**
  * Topics still waiting for their parts, each a ten-word lesson with nothing to choose.
@@ -56,7 +60,7 @@ describe('a sitting is one sitting long', () => {
     expect(unparted.sort()).toEqual([...NOT_YET_PARTED].sort())
   })
 
-  it('offers every topic a sitting of five, and the whole of it besides', () => {
+  it('offers every topic its parts, and the whole of it besides', () => {
     for (const lesson of lessons.filter((l) => l.parts !== undefined)) {
       const sizes = choicesOf(lesson)
       expect(sizes.at(-1)?.id).toBe(WHOLE)

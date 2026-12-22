@@ -116,6 +116,11 @@ export type Block =
       ask: Face
       /** The face the choices are shown by; never the same as `ask`. */
       show: Face
+      /**
+       * Shows the item's picture above the prompt, for a sentence several words could
+       * complete (design D173). Never with the picture as `ask` or `show`.
+       */
+      picture?: boolean
       count?: number
       /** Spoken when a prompt is answered; the plain English word without it. */
       speak?: string

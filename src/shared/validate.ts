@@ -124,6 +124,7 @@ const blockSchema = z.discriminatedUnion('type', [
     items: itemRefSchema,
     ask: faceSchema,
     show: faceSchema,
+    picture: z.boolean().optional(),
     count: z.number().int().min(2).optional(),
     speak: z.string().min(1).optional(),
   }),
@@ -406,6 +407,18 @@ function crossCheck(lesson: Lesson): string[] {
           errors.push(
             `${at}.ask: block "${block.id}" asks and shows by the same face "${block.ask}", ` +
               `which prints the answer in the question`,
+          )
+        }
+        if (block.picture === true && block.ask === 'emoji') {
+          errors.push(
+            `${at}.picture: block "${block.id}" already asks by the picture, ` +
+              `so declaring it would show it twice`,
+          )
+        }
+        if (block.picture === true && block.show === 'emoji') {
+          errors.push(
+            `${at}.picture: block "${block.id}" offers pictures as its choices, ` +
+              `so a picture beside the prompt prints the answer in the question`,
           )
         }
         const choices = block.count ?? 4

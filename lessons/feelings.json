@@ -1,0 +1,319 @@
+{
+  "id": "feelings",
+  "title": "Feelings & Emotions",
+  "emoji": "😄",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Feelings 1 · Happy and Sad",
+      "emoji": "😄",
+      "items": [
+        "happy",
+        "sad",
+        "angry",
+        "scared",
+        "excited",
+        "tired"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Feelings 2 · Hungry and Proud",
+      "emoji": "🏆",
+      "items": [
+        "sleepy",
+        "hungry",
+        "thirsty",
+        "surprised",
+        "bored",
+        "proud"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "happy",
+      "en": "happy",
+      "emoji": "😄",
+      "article": "none",
+      "l1": {
+        "word": "うれしい",
+        "romaji": "ureshii"
+      },
+      "example": "I feel happy when I play.",
+      "tags": {
+        "s": "I feel happy when I play.",
+        "gap": "I feel ____ when I play."
+      }
+    },
+    {
+      "id": "sad",
+      "en": "sad",
+      "emoji": "😢",
+      "article": "none",
+      "l1": {
+        "word": "悲しい",
+        "romaji": "kanashii"
+      },
+      "example": "I feel sad when my toy breaks.",
+      "tags": {
+        "s": "I feel sad when my toy breaks.",
+        "gap": "I feel ____ when my toy breaks."
+      }
+    },
+    {
+      "id": "angry",
+      "en": "angry",
+      "emoji": "😠",
+      "article": "none",
+      "l1": {
+        "word": "怒っている",
+        "romaji": "okotte iru"
+      },
+      "example": "I feel angry when someone is unkind.",
+      "tags": {
+        "s": "I feel angry when someone is unkind.",
+        "gap": "I feel ____ when someone is unkind."
+      }
+    },
+    {
+      "id": "scared",
+      "en": "scared",
+      "emoji": "😨",
+      "article": "none",
+      "l1": {
+        "word": "怖い",
+        "romaji": "kowai"
+      },
+      "example": "I feel scared during a big storm.",
+      "tags": {
+        "s": "I feel scared during a big storm.",
+        "gap": "I feel ____ during a big storm."
+      }
+    },
+    {
+      "id": "excited",
+      "en": "excited",
+      "emoji": "🤩",
+      "article": "none",
+      "l1": {
+        "word": "わくわくしている",
+        "romaji": "wakuwaku shite iru"
+      },
+      "example": "I am excited about my birthday.",
+      "tags": {
+        "s": "I am excited about my birthday.",
+        "gap": "I am ____ about my birthday."
+      }
+    },
+    {
+      "id": "tired",
+      "en": "tired",
+      "emoji": "🥱",
+      "article": "none",
+      "l1": {
+        "word": "疲れている",
+        "romaji": "tsukarete iru"
+      },
+      "example": "I feel tired after school.",
+      "tags": {
+        "s": "I feel tired after school.",
+        "gap": "I feel ____ after school."
+      }
+    },
+    {
+      "id": "sleepy",
+      "en": "sleepy",
+      "emoji": "😴",
+      "article": "none",
+      "l1": {
+        "word": "眠い",
+        "romaji": "nemui"
+      },
+      "example": "I am sleepy at night.",
+      "tags": {
+        "s": "I am sleepy at night.",
+        "gap": "I am ____ at night."
+      }
+    },
+    {
+      "id": "hungry",
+      "en": "hungry",
+      "emoji": "🍽️",
+      "article": "none",
+      "l1": {
+        "word": "お腹がすいた",
+        "romaji": "onaka ga suita"
+      },
+      "example": "I am hungry. Let's eat!",
+      "tags": {
+        "s": "I am hungry. Let's eat!",
+        "gap": "I am ____. Let's eat!"
+      }
+    },
+    {
+      "id": "thirsty",
+      "en": "thirsty",
+      "emoji": "🥤",
+      "article": "none",
+      "l1": {
+        "word": "喉が渇いた",
+        "romaji": "nodo ga kawaita"
+      },
+      "example": "I am thirsty. I need water.",
+      "tags": {
+        "s": "I am thirsty. I need water.",
+        "gap": "I am ____. I need water."
+      }
+    },
+    {
+      "id": "surprised",
+      "en": "surprised",
+      "emoji": "😲",
+      "article": "none",
+      "l1": {
+        "word": "驚いた",
+        "romaji": "odoroita"
+      },
+      "example": "I am surprised by the gift.",
+      "tags": {
+        "s": "I am surprised by the gift.",
+        "gap": "I am ____ by the gift."
+      }
+    },
+    {
+      "id": "bored",
+      "en": "bored",
+      "emoji": "😐",
+      "article": "none",
+      "l1": {
+        "word": "退屈している",
+        "romaji": "taikutsu shite iru"
+      },
+      "example": "I feel bored when I have nothing to do.",
+      "tags": {
+        "s": "I feel bored when I have nothing to do.",
+        "gap": "I feel ____ when I have nothing to do."
+      }
+    },
+    {
+      "id": "proud",
+      "en": "proud",
+      "emoji": "🏆",
+      "article": "none",
+      "l1": {
+        "word": "誇らしい",
+        "romaji": "hokorashii"
+      },
+      "example": "I am proud of my drawing.",
+      "tags": {
+        "s": "I am proud of my drawing.",
+        "gap": "I am ____ of my drawing."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "How do you feel today?",
+        "What makes you happy?",
+        "What do you do when you feel tired?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "face",
+      "type": "tpr",
+      "title": "🎭 Make a Face!",
+      "hint": "Listen, then show the feeling on your face!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "Show me your {en} face!"
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can say how you feel!"
+    }
+  ]
+}

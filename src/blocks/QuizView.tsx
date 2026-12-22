@@ -12,6 +12,9 @@ import styles from './blocks.module.css'
  * voice naming the item while the learner is still choosing would answer the question for
  * them. That is why this is not a listening exercise, and why it stays answerable on a
  * device that cannot speak at all (design D116).
+ *
+ * A sentence with a gap often has several right answers, so a quiz may show the item's
+ * picture above it to settle which word is meant (design D173).
  */
 export const QuizView: BlockView<'quiz'> = ({ lesson, block, state, seed, dispatch, speech }) => {
   const items = new Map(resolveItems(lesson, block.items).map((i) => [i.id, i]))
@@ -27,7 +30,10 @@ export const QuizView: BlockView<'quiz'> = ({ lesson, block, state, seed, dispat
         ) : block.ask === 'emoji' ? (
           <Picture lesson={lesson} item={target} />
         ) : (
-          <span className={styles.quizAsk}>{faceValue(target, block.ask)}</span>
+          <>
+            {block.picture === true && <Picture lesson={lesson} item={target} />}
+            <span className={styles.quizAsk}>{faceValue(target, block.ask)}</span>
+          </>
         )}
       </div>
 

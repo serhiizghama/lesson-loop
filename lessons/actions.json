@@ -1,0 +1,331 @@
+{
+  "id": "actions",
+  "title": "Action Words",
+  "emoji": "🏃",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Action Words 1 · Run and Dance",
+      "emoji": "🏃",
+      "items": [
+        "run",
+        "walk",
+        "jump",
+        "dance",
+        "sing",
+        "read"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Action Words 2 · Draw and Catch",
+      "emoji": "🎨",
+      "items": [
+        "write",
+        "draw",
+        "swim",
+        "clap",
+        "throw",
+        "catch"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "run",
+      "en": "run",
+      "emoji": "🏃",
+      "article": "none",
+      "l1": {
+        "word": "走る",
+        "romaji": "hashiru"
+      },
+      "example": "I can run fast.",
+      "tags": {
+        "s": "I can run fast.",
+        "gap": "I can ____ fast.",
+        "act": "Run on the spot!"
+      }
+    },
+    {
+      "id": "walk",
+      "en": "walk",
+      "emoji": "🚶",
+      "article": "none",
+      "l1": {
+        "word": "歩く",
+        "romaji": "aruku"
+      },
+      "example": "I walk to the classroom.",
+      "tags": {
+        "s": "I walk to the classroom.",
+        "gap": "I ____ to the classroom.",
+        "act": "Walk around your chair!"
+      }
+    },
+    {
+      "id": "jump",
+      "en": "jump",
+      "emoji": "🤸",
+      "article": "none",
+      "l1": {
+        "word": "跳ぶ",
+        "romaji": "tobu"
+      },
+      "example": "I can jump over the line.",
+      "tags": {
+        "s": "I can jump over the line.",
+        "gap": "I can ____ over the line.",
+        "act": "Jump three times!"
+      }
+    },
+    {
+      "id": "dance",
+      "en": "dance",
+      "emoji": "💃",
+      "article": "none",
+      "l1": {
+        "word": "踊る",
+        "romaji": "odoru"
+      },
+      "example": "I like to dance to music.",
+      "tags": {
+        "s": "I like to dance to music.",
+        "gap": "I like to ____ to music.",
+        "act": "Dance for five seconds!"
+      }
+    },
+    {
+      "id": "sing",
+      "en": "sing",
+      "emoji": "🎤",
+      "article": "none",
+      "l1": {
+        "word": "歌う",
+        "romaji": "utau"
+      },
+      "example": "I sing my favorite song.",
+      "tags": {
+        "s": "I sing my favorite song.",
+        "gap": "I ____ my favorite song.",
+        "act": "Sing a little song!"
+      }
+    },
+    {
+      "id": "read",
+      "en": "read",
+      "emoji": "📖",
+      "article": "none",
+      "l1": {
+        "word": "読む",
+        "romaji": "yomu"
+      },
+      "example": "I read a storybook.",
+      "tags": {
+        "s": "I read a storybook.",
+        "gap": "I ____ a storybook.",
+        "act": "Pretend to read a book!"
+      }
+    },
+    {
+      "id": "write",
+      "en": "write",
+      "emoji": "✍️",
+      "article": "none",
+      "l1": {
+        "word": "書く",
+        "romaji": "kaku"
+      },
+      "example": "I write in my notebook.",
+      "tags": {
+        "s": "I write in my notebook.",
+        "gap": "I ____ in my notebook.",
+        "act": "Write your name in the air!"
+      }
+    },
+    {
+      "id": "draw",
+      "en": "draw",
+      "emoji": "🎨",
+      "article": "none",
+      "l1": {
+        "word": "描く",
+        "romaji": "egaku"
+      },
+      "example": "I draw a cute cat.",
+      "tags": {
+        "s": "I draw a cute cat.",
+        "gap": "I ____ a cute cat.",
+        "act": "Draw a big circle in the air!"
+      }
+    },
+    {
+      "id": "swim",
+      "en": "swim",
+      "emoji": "🏊",
+      "article": "none",
+      "l1": {
+        "word": "泳ぐ",
+        "romaji": "oyogu"
+      },
+      "example": "I swim in the pool.",
+      "tags": {
+        "s": "I swim in the pool.",
+        "gap": "I ____ in the pool.",
+        "act": "Pretend to swim!"
+      }
+    },
+    {
+      "id": "clap",
+      "en": "clap",
+      "emoji": "👏",
+      "article": "none",
+      "l1": {
+        "word": "手をたたく",
+        "romaji": "te o tataku"
+      },
+      "example": "I clap my hands.",
+      "tags": {
+        "s": "I clap my hands.",
+        "gap": "I ____ my hands.",
+        "act": "Clap your hands three times!"
+      }
+    },
+    {
+      "id": "throw",
+      "en": "throw",
+      "emoji": "🥎",
+      "article": "none",
+      "l1": {
+        "word": "投げる",
+        "romaji": "nageru"
+      },
+      "example": "I throw the ball to my friend.",
+      "tags": {
+        "s": "I throw the ball to my friend.",
+        "gap": "I ____ the ball to my friend.",
+        "act": "Pretend to throw a ball!"
+      }
+    },
+    {
+      "id": "catch",
+      "en": "catch",
+      "emoji": "🧤",
+      "article": "none",
+      "l1": {
+        "word": "捕まえる",
+        "romaji": "tsukamaeru"
+      },
+      "example": "I can catch the ball.",
+      "tags": {
+        "s": "I can catch the ball.",
+        "gap": "I can ____ the ball.",
+        "act": "Pretend to catch a ball!"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "Can you show me how you jump?",
+        "What do you like to do at the park?",
+        "Can you name an action you do every day?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "act",
+      "type": "tpr",
+      "title": "🎮 Move Your Body!",
+      "hint": "Listen, then stand up and do it!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:act}"
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can say what you do when you move!"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "id": "transport",
+  "title": "Transportation",
+  "emoji": "🚌",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Transportation 1 · Cars and Trains",
+      "emoji": "🚗",
+      "items": [
+        "car",
+        "bus",
+        "train",
+        "bicycle",
+        "motorcycle",
+        "airplane"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Transportation 2 · Boats and Taxis",
+      "emoji": "🚢",
+      "items": [
+        "boat",
+        "ship",
+        "taxi",
+        "helicopter",
+        "truck",
+        "subway"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "car",
+      "en": "car",
+      "emoji": "🚗",
+      "l1": {
+        "word": "車",
+        "romaji": "kuruma"
+      },
+      "example": "My family travels by car.",
+      "tags": {
+        "s": "My family travels by car.",
+        "gap": "My family travels by ____.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "bus",
+      "en": "bus",
+      "emoji": "🚌",
+      "l1": {
+        "word": "バス",
+        "romaji": "basu"
+      },
+      "example": "I take the bus to school.",
+      "tags": {
+        "s": "I take the bus to school.",
+        "gap": "I take the ____ to school.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "train",
+      "en": "train",
+      "emoji": "🚆",
+      "l1": {
+        "word": "電車",
+        "romaji": "densha"
+      },
+      "example": "The train is fast.",
+      "tags": {
+        "s": "The train is fast.",
+        "gap": "The ____ is fast.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "bicycle",
+      "en": "bicycle",
+      "emoji": "🚲",
+      "l1": {
+        "word": "自転車",
+        "romaji": "jitensha"
+      },
+      "example": "I ride my bicycle in the park.",
+      "tags": {
+        "s": "I ride my bicycle in the park.",
+        "gap": "I ride my ____ in the park.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "motorcycle",
+      "en": "motorcycle",
+      "emoji": "🏍️",
+      "l1": {
+        "word": "オートバイ",
+        "romaji": "ootobai"
+      },
+      "example": "My uncle rides a motorcycle.",
+      "tags": {
+        "s": "My uncle rides a motorcycle.",
+        "gap": "My uncle rides a ____.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "airplane",
+      "en": "airplane",
+      "emoji": "✈️",
+      "l1": {
+        "word": "飛行機",
+        "romaji": "hikouki"
+      },
+      "example": "We travel by airplane.",
+      "tags": {
+        "s": "We travel by airplane.",
+        "gap": "We travel by ____.",
+        "way": "air"
+      }
+    },
+    {
+      "id": "boat",
+      "en": "boat",
+      "emoji": "🚤",
+      "l1": {
+        "word": "ボート",
+        "romaji": "booto"
+      },
+      "example": "The boat is on the water.",
+      "tags": {
+        "s": "The boat is on the water.",
+        "gap": "The ____ is on the water.",
+        "way": "water"
+      }
+    },
+    {
+      "id": "ship",
+      "en": "ship",
+      "emoji": "🚢",
+      "l1": {
+        "word": "船",
+        "romaji": "fune"
+      },
+      "example": "The ship is very big.",
+      "tags": {
+        "s": "The ship is very big.",
+        "gap": "The ____ is very big.",
+        "way": "water"
+      }
+    },
+    {
+      "id": "taxi",
+      "en": "taxi",
+      "emoji": "🚕",
+      "l1": {
+        "word": "タクシー",
+        "romaji": "takushii"
+      },
+      "example": "We take a taxi to the hotel.",
+      "tags": {
+        "s": "We take a taxi to the hotel.",
+        "gap": "We take a ____ to the hotel.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "helicopter",
+      "en": "helicopter",
+      "emoji": "🚁",
+      "l1": {
+        "word": "ヘリコプター",
+        "romaji": "herikoputaa"
+      },
+      "example": "The helicopter flies over the city.",
+      "tags": {
+        "s": "The helicopter flies over the city.",
+        "gap": "The ____ flies over the city.",
+        "way": "air"
+      }
+    },
+    {
+      "id": "truck",
+      "en": "truck",
+      "emoji": "🚚",
+      "l1": {
+        "word": "トラック",
+        "romaji": "torakku"
+      },
+      "example": "The truck carries boxes.",
+      "tags": {
+        "s": "The truck carries boxes.",
+        "gap": "The ____ carries boxes.",
+        "way": "land"
+      }
+    },
+    {
+      "id": "subway",
+      "en": "subway",
+      "emoji": "🚇",
+      "l1": {
+        "word": "地下鉄",
+        "romaji": "chikatetsu"
+      },
+      "example": "I ride the subway in the city.",
+      "tags": {
+        "s": "I ride the subway in the city.",
+        "gap": "I ride the ____ in the city.",
+        "way": "land"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "How do you travel to school?",
+        "Have you ever been on an airplane?",
+        "Which vehicle would you like to ride?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "where",
+      "type": "sort",
+      "title": "🗺️ Land, Water or Air?",
+      "hint": "All twelve words. Tap one, then tap the place where it travels.",
+      "only": [
+        "more"
+      ],
+      "items": {
+        "select": "all"
+      },
+      "by": "way",
+      "buckets": [
+        {
+          "key": "land",
+          "label": "Land",
+          "emoji": "🛣️"
+        },
+        {
+          "key": "water",
+          "label": "Water",
+          "emoji": "🌊"
+        },
+        {
+          "key": "air",
+          "label": "Air",
+          "emoji": "☁️"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can talk about how you travel!"
+    }
+  ]
+}

@@ -318,7 +318,7 @@ export const SECTIONS: readonly Section[] = [
         <p>Five steps, and you are teaching:</p>
         <ol>
           <li>Pick a topic on the home screen.</li>
-          <li>Pick how much of it this sitting teaches — five words, or the whole topic.</li>
+          <li>Pick how much of it this sitting teaches — five or six words, or the whole topic.</li>
           <li>Play the first exercise yourself, so you have seen what the child will see.</li>
           <li>
             Press <b>👋 Invite student</b>. A room opens carrying the lesson exactly as it
@@ -360,8 +360,8 @@ export const SECTIONS: readonly Section[] = [
           </li>
         </ul>
         <p>
-          Choose by the child in front of you. Five new words is the usual sitting; ten is
-          for a child who has met them before. A topic short enough for one sitting offers
+          Choose by the child in front of you. Five or six new words is the usual sitting;
+          the whole topic is for a child who has met them before. A topic short enough for one sitting offers
           nothing to choose and simply opens.
         </p>
         <p>Changing the size starts the lesson again from the beginning.</p>

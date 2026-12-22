@@ -1,0 +1,320 @@
+{
+  "id": "hobbies",
+  "title": "Hobbies & Activities",
+  "emoji": "🎨",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Hobbies 1 · Singing and Dancing",
+      "emoji": "🎤",
+      "items": [
+        "singing",
+        "dancing",
+        "drawing",
+        "painting",
+        "reading",
+        "cooking"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Hobbies 2 · Sports and Gardens",
+      "emoji": "🚴",
+      "items": [
+        "cycling",
+        "swimming",
+        "playing-soccer",
+        "taking-photos",
+        "gardening",
+        "playing-the-piano"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "singing",
+      "en": "singing",
+      "emoji": "🎤",
+      "article": "none",
+      "l1": {
+        "word": "歌うこと",
+        "romaji": "utau koto"
+      },
+      "example": "I like singing pop songs.",
+      "tags": {
+        "s": "I like singing pop songs.",
+        "gap": "I like ____ pop songs."
+      }
+    },
+    {
+      "id": "dancing",
+      "en": "dancing",
+      "emoji": "💃",
+      "article": "none",
+      "l1": {
+        "word": "踊ること",
+        "romaji": "odoru koto"
+      },
+      "example": "Dancing makes me happy.",
+      "tags": {
+        "s": "Dancing makes me happy.",
+        "gap": "____ makes me happy."
+      }
+    },
+    {
+      "id": "drawing",
+      "en": "drawing",
+      "emoji": "🎨",
+      "article": "none",
+      "l1": {
+        "word": "絵を描くこと",
+        "romaji": "e o kaku koto"
+      },
+      "example": "I enjoy drawing animals.",
+      "tags": {
+        "s": "I enjoy drawing animals.",
+        "gap": "I enjoy ____ animals."
+      }
+    },
+    {
+      "id": "painting",
+      "en": "painting",
+      "emoji": "🖌️",
+      "article": "none",
+      "l1": {
+        "word": "絵の具で描くこと",
+        "romaji": "enogu de kaku koto"
+      },
+      "example": "I like painting with my sister.",
+      "tags": {
+        "s": "I like painting with my sister.",
+        "gap": "I like ____ with my sister."
+      }
+    },
+    {
+      "id": "reading",
+      "en": "reading",
+      "emoji": "📚",
+      "article": "none",
+      "l1": {
+        "word": "読書",
+        "romaji": "dokusho"
+      },
+      "example": "Reading is fun for me.",
+      "tags": {
+        "s": "Reading is fun for me.",
+        "gap": "____ is fun for me."
+      }
+    },
+    {
+      "id": "cooking",
+      "en": "cooking",
+      "emoji": "🍳",
+      "article": "none",
+      "l1": {
+        "word": "料理",
+        "romaji": "ryouri"
+      },
+      "example": "I help my mom with cooking.",
+      "tags": {
+        "s": "I help my mom with cooking.",
+        "gap": "I help my mom with ____."
+      }
+    },
+    {
+      "id": "cycling",
+      "en": "cycling",
+      "emoji": "🚴",
+      "article": "none",
+      "l1": {
+        "word": "サイクリング",
+        "romaji": "saikuringu"
+      },
+      "example": "I go cycling on Sundays.",
+      "tags": {
+        "s": "I go cycling on Sundays.",
+        "gap": "I go ____ on Sundays."
+      }
+    },
+    {
+      "id": "swimming",
+      "en": "swimming",
+      "emoji": "🏊",
+      "article": "none",
+      "l1": {
+        "word": "水泳",
+        "romaji": "suiei"
+      },
+      "example": "Swimming is my favorite activity.",
+      "tags": {
+        "s": "Swimming is my favorite activity.",
+        "gap": "____ is my favorite activity."
+      }
+    },
+    {
+      "id": "playing-soccer",
+      "en": "playing soccer",
+      "emoji": "⚽",
+      "article": "none",
+      "l1": {
+        "word": "サッカーをすること",
+        "romaji": "sakkaa o suru koto"
+      },
+      "example": "I enjoy playing soccer.",
+      "tags": {
+        "s": "I enjoy playing soccer.",
+        "gap": "I enjoy ____."
+      }
+    },
+    {
+      "id": "taking-photos",
+      "en": "taking photos",
+      "emoji": "📷",
+      "article": "none",
+      "l1": {
+        "word": "写真を撮ること",
+        "romaji": "shashin o toru koto"
+      },
+      "example": "I like taking photos of flowers.",
+      "tags": {
+        "s": "I like taking photos of flowers.",
+        "gap": "I like ____ of flowers."
+      }
+    },
+    {
+      "id": "gardening",
+      "en": "gardening",
+      "emoji": "🌱",
+      "article": "none",
+      "l1": {
+        "word": "ガーデニング",
+        "romaji": "gaadeningu"
+      },
+      "example": "I help my family with gardening.",
+      "tags": {
+        "s": "I help my family with gardening.",
+        "gap": "I help my family with ____."
+      }
+    },
+    {
+      "id": "playing-the-piano",
+      "en": "playing the piano",
+      "emoji": "🎹",
+      "article": "none",
+      "l1": {
+        "word": "ピアノを弾くこと",
+        "romaji": "piano o hiku koto"
+      },
+      "example": "I like playing the piano.",
+      "tags": {
+        "s": "I like playing the piano.",
+        "gap": "I like ____."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "What do you like doing after school?",
+        "Do you prefer indoor or outdoor activities?",
+        "What hobby would you like to try?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "prefer",
+      "type": "prefer",
+      "title": "⚖️ This or That?",
+      "hint": "Which do you like more? Tap it, then say why: because…",
+      "items": {
+        "select": "new"
+      },
+      "rounds": 4,
+      "sentence": "I like {en} more than {other}."
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can talk about the things you love to do!"
+    }
+  ]
+}

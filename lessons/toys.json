@@ -1,0 +1,310 @@
+{
+  "id": "toys",
+  "title": "Toys & Games",
+  "emoji": "🧸",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Toys 1 · Ball and Kite",
+      "emoji": "🧸",
+      "items": [
+        "ball",
+        "doll",
+        "teddy-bear",
+        "toy-car",
+        "blocks",
+        "kite"
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Toys 2 · Puzzles and Games",
+      "emoji": "🧩",
+      "items": [
+        "puzzle",
+        "yo-yo",
+        "board-game",
+        "robot",
+        "train-set",
+        "jump-rope"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ball",
+      "en": "ball",
+      "emoji": "⚽",
+      "l1": {
+        "word": "ボール",
+        "romaji": "booru"
+      },
+      "example": "I play with a ball.",
+      "tags": {
+        "s": "I play with a ball.",
+        "gap": "I play with a ____."
+      }
+    },
+    {
+      "id": "doll",
+      "en": "doll",
+      "emoji": "🪆",
+      "l1": {
+        "word": "人形",
+        "romaji": "ningyou"
+      },
+      "example": "My doll has a pink dress.",
+      "tags": {
+        "s": "My doll has a pink dress.",
+        "gap": "My ____ has a pink dress."
+      }
+    },
+    {
+      "id": "teddy-bear",
+      "en": "teddy bear",
+      "emoji": "🧸",
+      "l1": {
+        "word": "テディベア",
+        "romaji": "tedibea"
+      },
+      "example": "I sleep with my teddy bear.",
+      "tags": {
+        "s": "I sleep with my teddy bear.",
+        "gap": "I sleep with my ____."
+      }
+    },
+    {
+      "id": "toy-car",
+      "en": "toy car",
+      "emoji": "🚗",
+      "l1": {
+        "word": "おもちゃの車",
+        "romaji": "omocha no kuruma"
+      },
+      "example": "My toy car is red.",
+      "tags": {
+        "s": "My toy car is red.",
+        "gap": "My ____ is red."
+      }
+    },
+    {
+      "id": "blocks",
+      "en": "blocks",
+      "emoji": "🧱",
+      "plural": true,
+      "l1": {
+        "word": "積み木",
+        "romaji": "tsumiki"
+      },
+      "example": "I build a house with blocks.",
+      "tags": {
+        "s": "I build a house with blocks.",
+        "gap": "I build a house with ____."
+      }
+    },
+    {
+      "id": "kite",
+      "en": "kite",
+      "emoji": "🪁",
+      "l1": {
+        "word": "凧",
+        "romaji": "tako"
+      },
+      "example": "I fly my kite in the park.",
+      "tags": {
+        "s": "I fly my kite in the park.",
+        "gap": "I fly my ____ in the park."
+      }
+    },
+    {
+      "id": "puzzle",
+      "en": "puzzle",
+      "emoji": "🧩",
+      "l1": {
+        "word": "パズル",
+        "romaji": "pazuru"
+      },
+      "example": "I do a puzzle with my sister.",
+      "tags": {
+        "s": "I do a puzzle with my sister.",
+        "gap": "I do a ____ with my sister."
+      }
+    },
+    {
+      "id": "yo-yo",
+      "en": "yo-yo",
+      "emoji": "🪀",
+      "l1": {
+        "word": "ヨーヨー",
+        "romaji": "yooyoo"
+      },
+      "example": "I can play with a yo-yo.",
+      "tags": {
+        "s": "I can play with a yo-yo.",
+        "gap": "I can play with a ____."
+      }
+    },
+    {
+      "id": "board-game",
+      "en": "board game",
+      "emoji": "🎲",
+      "l1": {
+        "word": "ボードゲーム",
+        "romaji": "boodogeemu"
+      },
+      "example": "We play a board game together.",
+      "tags": {
+        "s": "We play a board game together.",
+        "gap": "We play a ____ together."
+      }
+    },
+    {
+      "id": "robot",
+      "en": "robot",
+      "emoji": "🤖",
+      "l1": {
+        "word": "ロボット",
+        "romaji": "robotto"
+      },
+      "example": "My robot can move.",
+      "tags": {
+        "s": "My robot can move.",
+        "gap": "My ____ can move."
+      }
+    },
+    {
+      "id": "train-set",
+      "en": "train set",
+      "emoji": "🚂",
+      "l1": {
+        "word": "電車のおもちゃ",
+        "romaji": "densha no omocha"
+      },
+      "example": "I have a small train set.",
+      "tags": {
+        "s": "I have a small train set.",
+        "gap": "I have a small ____."
+      }
+    },
+    {
+      "id": "jump-rope",
+      "en": "jump rope",
+      "emoji": "➰",
+      "l1": {
+        "word": "縄跳び",
+        "romaji": "nawatobi"
+      },
+      "example": "I jump rope with my friends.",
+      "tags": {
+        "s": "I jump rope with my friends.",
+        "gap": "I ____ with my friends."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "What is your favorite toy?",
+        "Do you like playing alone or with friends?",
+        "What game do you play at home?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "have",
+      "type": "yesno",
+      "title": "🧸 Do You Have One?",
+      "hint": "Say your answer first, then tap Yes or No!",
+      "items": {
+        "select": "new"
+      },
+      "question": "Do you have {article} {en}?",
+      "yes": "Yes, I do. I have {article} {en}.",
+      "no": "No, I don't."
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can talk about your toys and games!"
+    }
+  ]
+}

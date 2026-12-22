@@ -447,6 +447,27 @@ describe('the three exercises added for Shapes', () => {
     expect(message).toContain('prints the answer in the question')
   })
 
+  it('accepts a quiz showing the picture beside a sentence, over choices of words', () => {
+    const result = validateLesson(
+      withBlock({ ...quiz, ask: 'tag:sound', show: 'en', picture: true }),
+    )
+    expect(result.ok).toBe(true)
+    if (!result.ok) return
+    expect(result.lesson.blocks.at(-1)).toMatchObject({ picture: true })
+  })
+
+  it('rejects a pictured quiz that already asks by the picture', () => {
+    const message = errorsOf({ ...quiz, ask: 'emoji', show: 'en', picture: true })
+    expect(message).toContain('blocks.1.picture: block "guess"')
+    expect(message).toContain('show it twice')
+  })
+
+  it('rejects a pictured quiz that offers pictures as the choices', () => {
+    const message = errorsOf({ ...quiz, ask: 'tag:sound', show: 'emoji', picture: true })
+    expect(message).toContain('blocks.1.picture: block "guess"')
+    expect(message).toContain('prints the answer in the question')
+  })
+
   it('rejects a quiz offering more choices than it has items', () => {
     expect(errorsOf({ ...quiz, count: 9 })).toContain('offers 9 choices but selects 3 items')
   })

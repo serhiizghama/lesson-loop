@@ -1,0 +1,401 @@
+{
+  "id": "prepositions",
+  "title": "Prepositions of Place",
+  "emoji": "📦",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "first",
+      "title": "Prepositions 1 · In, On, Under",
+      "emoji": "📦",
+      "items": [
+        "in",
+        "on",
+        "under",
+        "behind",
+        "in-front-of",
+        "next-to"
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Prepositions 2 · Between and Near",
+      "emoji": "🌳",
+      "items": [
+        "between",
+        "near",
+        "above",
+        "below",
+        "inside",
+        "outside"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "in",
+      "en": "in",
+      "emoji": "📦",
+      "article": "none",
+      "l1": {
+        "word": "〜の中に",
+        "romaji": "… no naka ni"
+      },
+      "example": "The ball is in the box.",
+      "tags": {
+        "s": "The ball is in the box.",
+        "gap": "The ball is ____ the box.",
+        "do": "Put your pencil in your bag!"
+      }
+    },
+    {
+      "id": "on",
+      "en": "on",
+      "emoji": "📚",
+      "article": "none",
+      "l1": {
+        "word": "〜の上に",
+        "romaji": "… no ue ni"
+      },
+      "example": "The book is on the table.",
+      "tags": {
+        "s": "The book is on the table.",
+        "gap": "The book is ____ the table.",
+        "do": "Put your pencil on your desk!"
+      }
+    },
+    {
+      "id": "under",
+      "en": "under",
+      "emoji": "🪑",
+      "article": "none",
+      "l1": {
+        "word": "〜の下に",
+        "romaji": "… no shita ni"
+      },
+      "example": "The cat is under the chair.",
+      "tags": {
+        "s": "The cat is under the chair.",
+        "gap": "The cat is ____ the chair.",
+        "do": "Put your pencil under your chair!"
+      }
+    },
+    {
+      "id": "behind",
+      "en": "behind",
+      "emoji": "🚪",
+      "article": "none",
+      "l1": {
+        "word": "〜の後ろに",
+        "romaji": "… no ushiro ni"
+      },
+      "example": "The bag is behind the door.",
+      "tags": {
+        "s": "The bag is behind the door.",
+        "gap": "The bag is ____ the door.",
+        "do": "Put your hands behind your back!"
+      }
+    },
+    {
+      "id": "in-front-of",
+      "en": "in front of",
+      "emoji": "🧍",
+      "article": "none",
+      "l1": {
+        "word": "〜の前に",
+        "romaji": "… no mae ni"
+      },
+      "example": "I stand in front of the class.",
+      "tags": {
+        "s": "I stand in front of the class.",
+        "gap": "I stand ____ the class.",
+        "do": "Put your pencil in front of you!"
+      }
+    },
+    {
+      "id": "next-to",
+      "en": "next to",
+      "emoji": "👫",
+      "article": "none",
+      "l1": {
+        "word": "〜の隣に",
+        "romaji": "… no tonari ni"
+      },
+      "example": "I sit next to my friend.",
+      "tags": {
+        "s": "I sit next to my friend.",
+        "gap": "I sit ____ my friend.",
+        "do": "Put your pencil next to your book!"
+      }
+    },
+    {
+      "id": "between",
+      "en": "between",
+      "emoji": "🍎",
+      "article": "none",
+      "l1": {
+        "word": "〜の間に",
+        "romaji": "… no aida ni"
+      },
+      "example": "The ball is between the boxes.",
+      "tags": {
+        "s": "The ball is between the boxes.",
+        "gap": "The ball is ____ the boxes.",
+        "do": "Put your pencil between two books!"
+      }
+    },
+    {
+      "id": "near",
+      "en": "near",
+      "emoji": "🏠",
+      "article": "none",
+      "l1": {
+        "word": "〜の近くに",
+        "romaji": "… no chikaku ni"
+      },
+      "example": "The park is near my house.",
+      "tags": {
+        "s": "The park is near my house.",
+        "gap": "The park is ____ my house.",
+        "do": "Put your pencil near your book!"
+      }
+    },
+    {
+      "id": "above",
+      "en": "above",
+      "emoji": "☁️",
+      "article": "none",
+      "l1": {
+        "word": "〜の上方に",
+        "romaji": "… no jouhou ni"
+      },
+      "example": "The picture is above the sofa.",
+      "tags": {
+        "s": "The picture is above the sofa.",
+        "gap": "The picture is ____ the sofa.",
+        "do": "Hold your pencil above your head!"
+      }
+    },
+    {
+      "id": "below",
+      "en": "below",
+      "emoji": "⬇️",
+      "article": "none",
+      "l1": {
+        "word": "〜の下方に",
+        "romaji": "… no kahou ni"
+      },
+      "example": "The shoes are below the shelf.",
+      "tags": {
+        "s": "The shoes are below the shelf.",
+        "gap": "The shoes are ____ the shelf.",
+        "do": "Hold your pencil below your chin!"
+      }
+    },
+    {
+      "id": "inside",
+      "en": "inside",
+      "emoji": "🎁",
+      "article": "none",
+      "l1": {
+        "word": "内側に",
+        "romaji": "uchigawa ni"
+      },
+      "example": "The gift is inside the bag.",
+      "tags": {
+        "s": "The gift is inside the bag.",
+        "gap": "The gift is ____ the bag.",
+        "do": "Put your pencil inside your pencil case!"
+      }
+    },
+    {
+      "id": "outside",
+      "en": "outside",
+      "emoji": "🌳",
+      "article": "none",
+      "l1": {
+        "word": "外に",
+        "romaji": "soto ni"
+      },
+      "example": "The children are outside.",
+      "tags": {
+        "s": "The children are outside.",
+        "gap": "The children are ____.",
+        "do": "Put your pencil outside your bag!"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "Where is your pencil now?",
+        "Can you put your book on the desk?",
+        "Where do you keep your shoes?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic-first",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "only": [
+        "first"
+      ],
+      "items": {
+        "select": "ids",
+        "ids": [
+          "in",
+          "on",
+          "under",
+          "behind",
+          "in-front-of",
+          "next-to"
+        ]
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "pic-more",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "only": [
+        "more"
+      ],
+      "items": {
+        "select": "ids",
+        "ids": [
+          "between",
+          "near",
+          "above",
+          "below",
+          "inside",
+          "outside"
+        ]
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap-first",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "only": [
+        "first"
+      ],
+      "items": {
+        "select": "ids",
+        "ids": [
+          "in",
+          "on",
+          "under",
+          "behind",
+          "in-front-of",
+          "next-to"
+        ]
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "gap-more",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "only": [
+        "more"
+      ],
+      "items": {
+        "select": "ids",
+        "ids": [
+          "between",
+          "near",
+          "above",
+          "below",
+          "inside",
+          "outside"
+        ]
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "do",
+      "type": "tpr",
+      "title": "✏️ Where Does It Go?",
+      "hint": "Get your pencil ready. Listen, then do it!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:do}"
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can say where things are!"
+    }
+  ]
+}

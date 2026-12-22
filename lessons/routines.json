@@ -1,0 +1,346 @@
+{
+  "id": "routines",
+  "title": "Daily Routines",
+  "emoji": "⏰",
+  "audience": "kids",
+  "l1": "ja",
+  "parts": [
+    {
+      "id": "morning",
+      "title": "Daily Routines 1 · In the Morning",
+      "emoji": "⏰",
+      "items": [
+        "wake-up",
+        "get-dressed",
+        "brush-my-teeth",
+        "wash-my-face",
+        "eat-breakfast",
+        "go-to-school"
+      ]
+    },
+    {
+      "id": "later",
+      "title": "Daily Routines 2 · After School",
+      "emoji": "🛁",
+      "items": [
+        "study",
+        "play",
+        "take-a-bath",
+        "eat-dinner",
+        "read-a-book",
+        "go-to-bed"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "wake-up",
+      "en": "wake up",
+      "emoji": "⏰",
+      "article": "none",
+      "l1": {
+        "word": "目を覚ます",
+        "romaji": "me o samasu"
+      },
+      "example": "I wake up at seven.",
+      "tags": {
+        "s": "I wake up at seven.",
+        "gap": "I ____ at seven.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "get-dressed",
+      "en": "get dressed",
+      "emoji": "👕",
+      "article": "none",
+      "l1": {
+        "word": "服を着る",
+        "romaji": "fuku o kiru"
+      },
+      "example": "I get dressed after breakfast.",
+      "tags": {
+        "s": "I get dressed after breakfast.",
+        "gap": "I ____ after breakfast.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "brush-my-teeth",
+      "en": "brush my teeth",
+      "emoji": "🪥",
+      "article": "none",
+      "l1": {
+        "word": "歯を磨く",
+        "romaji": "ha o migaku"
+      },
+      "example": "I brush my teeth every morning.",
+      "tags": {
+        "s": "I brush my teeth every morning.",
+        "gap": "I ____ every morning.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "wash-my-face",
+      "en": "wash my face",
+      "emoji": "🚿",
+      "article": "none",
+      "l1": {
+        "word": "顔を洗う",
+        "romaji": "kao o arau"
+      },
+      "example": "I wash my face in the morning.",
+      "tags": {
+        "s": "I wash my face in the morning.",
+        "gap": "I ____ in the morning.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "eat-breakfast",
+      "en": "eat breakfast",
+      "emoji": "🥣",
+      "article": "none",
+      "l1": {
+        "word": "朝食を食べる",
+        "romaji": "choushoku o taberu"
+      },
+      "example": "I eat breakfast with my family.",
+      "tags": {
+        "s": "I eat breakfast with my family.",
+        "gap": "I ____ with my family.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "go-to-school",
+      "en": "go to school",
+      "emoji": "🎒",
+      "article": "none",
+      "l1": {
+        "word": "学校へ行く",
+        "romaji": "gakkou e iku"
+      },
+      "example": "I go to school by bus.",
+      "tags": {
+        "s": "I go to school by bus.",
+        "gap": "I ____ by bus.",
+        "when": "morning"
+      }
+    },
+    {
+      "id": "study",
+      "en": "study",
+      "emoji": "📚",
+      "article": "none",
+      "l1": {
+        "word": "勉強する",
+        "romaji": "benkyou suru"
+      },
+      "example": "I study English after school.",
+      "tags": {
+        "s": "I study English after school.",
+        "gap": "I ____ English after school.",
+        "when": "later"
+      }
+    },
+    {
+      "id": "play",
+      "en": "play",
+      "emoji": "🧸",
+      "article": "none",
+      "l1": {
+        "word": "遊ぶ",
+        "romaji": "asobu"
+      },
+      "example": "I play with my friends.",
+      "tags": {
+        "s": "I play with my friends.",
+        "gap": "I ____ with my friends.",
+        "when": "later"
+      }
+    },
+    {
+      "id": "take-a-bath",
+      "en": "take a bath",
+      "emoji": "🛁",
+      "article": "none",
+      "l1": {
+        "word": "お風呂に入る",
+        "romaji": "ofuro ni hairu"
+      },
+      "example": "I take a bath in the evening.",
+      "tags": {
+        "s": "I take a bath in the evening.",
+        "gap": "I ____ in the evening.",
+        "when": "later"
+      }
+    },
+    {
+      "id": "eat-dinner",
+      "en": "eat dinner",
+      "emoji": "🍚",
+      "article": "none",
+      "l1": {
+        "word": "夕食を食べる",
+        "romaji": "yuushoku o taberu"
+      },
+      "example": "I eat dinner at seven.",
+      "tags": {
+        "s": "I eat dinner at seven.",
+        "gap": "I ____ at seven.",
+        "when": "later"
+      }
+    },
+    {
+      "id": "read-a-book",
+      "en": "read a book",
+      "emoji": "📕",
+      "article": "none",
+      "l1": {
+        "word": "本を読む",
+        "romaji": "hon o yomu"
+      },
+      "example": "I read a book before bed.",
+      "tags": {
+        "s": "I read a book before bed.",
+        "gap": "I ____ before bed.",
+        "when": "later"
+      }
+    },
+    {
+      "id": "go-to-bed",
+      "en": "go to bed",
+      "emoji": "🛏️",
+      "article": "none",
+      "l1": {
+        "word": "寝る",
+        "romaji": "neru"
+      },
+      "example": "I go to bed at nine.",
+      "tags": {
+        "s": "I go to bed at nine.",
+        "gap": "I ____ at nine.",
+        "when": "later"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "warm",
+      "type": "phrases",
+      "title": "🔥 Warm-Up: Let's Talk!",
+      "hint": "Tap 🔊 to hear the question, then answer out loud. There are no wrong ideas!",
+      "lines": [
+        "What time do you wake up?",
+        "What do you do before going to school?",
+        "What is the last thing you do before bed?"
+      ]
+    },
+    {
+      "id": "learn",
+      "type": "cards",
+      "title": "👀 Look and Learn",
+      "hint": "Tap each card to hear the word and see the Japanese. Say it out loud!",
+      "items": {
+        "select": "new"
+      },
+      "front": "emoji",
+      "back": [
+        "en",
+        "l1"
+      ]
+    },
+    {
+      "id": "pic",
+      "type": "quiz",
+      "title": "🎯 Picture Quiz",
+      "hint": "Look at the picture, then tap the right word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "emoji",
+      "show": "en",
+      "count": 4
+    },
+    {
+      "id": "meaning",
+      "type": "match",
+      "title": "🔎 Match the Meaning",
+      "hint": "Tap the Japanese, then tap the English word.",
+      "items": {
+        "select": "new"
+      },
+      "left": "l1",
+      "right": "en",
+      "count": 6
+    },
+    {
+      "id": "gap",
+      "type": "quiz",
+      "title": "✏️ Complete the Sentence",
+      "hint": "Look at the picture and read the sentence. Tap the missing word.",
+      "items": {
+        "select": "new"
+      },
+      "ask": "tag:gap",
+      "show": "en",
+      "count": 4,
+      "picture": true,
+      "speak": "{tag:s}"
+    },
+    {
+      "id": "when",
+      "type": "sort",
+      "title": "🕐 Morning or After School?",
+      "hint": "All twelve routines. Tap one, then tap the time of day when you do it.",
+      "only": [
+        "later"
+      ],
+      "items": {
+        "select": "all"
+      },
+      "by": "when",
+      "buckets": [
+        {
+          "key": "morning",
+          "label": "Morning",
+          "emoji": "🌅"
+        },
+        {
+          "key": "later",
+          "label": "After school",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "type": "tpr",
+      "title": "🗣️ Make It About You",
+      "hint": "Listen to the sentence, then say one about you!",
+      "items": {
+        "select": "new"
+      },
+      "prompt": "{tag:s} Now you! Use \"{en}\" in your own sentence."
+    },
+    {
+      "id": "review",
+      "type": "phrases",
+      "title": "🏆 3, 2, 1… Remember!",
+      "hint": "Tap 🔊 to hear each line, then tell your teacher!",
+      "lines": [
+        "Tell me three new words you remember.",
+        "Say two sentences with today's words.",
+        "Tell me one thing you enjoyed."
+      ]
+    },
+    {
+      "id": "done",
+      "type": "finish",
+      "title": "🎉 Great job!",
+      "message": "Great job! Now you can talk about your day!"
+    }
+  ]
+}

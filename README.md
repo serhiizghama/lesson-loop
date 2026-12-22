@@ -26,11 +26,11 @@ with no picture falls back to its emoji, so a lesson plays the moment its JSON e
 is illustrated afterwards — `npm run pictures` draws whatever is missing. Two lessons opt
 out on purpose: colours are exact SVG swatches rather than drawings, because "red" has to
 be red, and numbers keep their keycap emoji, because a drawn four that reads as a nine is
-a wrong answer rather than a style problem. Eight topics — fruit, drinks, family, places,
-clothes, home, school and weather — are not drawn either: their words are plain enough that
-an openly licensed set already has them, so their pictures are Microsoft Fluent Emoji
-rendered onto the same square (see `THIRD_PARTY_NOTICES.md`). The one drawing of ours among
-them is the fridge, because that set has none. Do not delete one to have it redrawn — the
+a wrong answer rather than a style problem. Every topic but animals, body parts,
+food, shapes and those two is not drawn either: the words are plain enough that an openly
+licensed set already has them, so their pictures are Microsoft Fluent Emoji, alone or two or
+three composed, on the same square (see `THIRD_PARTY_NOTICES.md`). Where that set has nothing
+that says the word — a fridge, a desk, and every preposition — the picture is an SVG of our own. Do not delete one to have it redrawn — the
 script would draw it in the house style, and it would no longer match its topic.
 
 ## Rooms: two links, two halves of the same lesson
@@ -241,7 +241,7 @@ block may also carry `"only": ["<part id>"]`.
 | `listen` | Hears a word and taps the right picture | `choices` |
 | `tpr` | Follows a spoken instruction with their body | `prompt` (template) |
 | `phrases` | Taps 🔊 on a model sentence, then says it | `lines` (literal sentences) |
-| `quiz` | Sees something and taps the item it names | `ask`, `show` (faces), `count`, `speak` |
+| `quiz` | Sees something and taps the item it names | `ask`, `show` (faces), `picture`, `count`, `speak` |
 | `describe` | Answers two questions about one item | `questions` (two: label + face), `sentence` |
 | `hotspot` | Taps a word, then the place on a drawing it names | `scene`, `spots`, `speak` |
 | `memory` | Turns cards face up two at a time to find pairs | `left`, `right` (faces), `count`, `speak` |
@@ -268,7 +268,9 @@ tag. "Which sound does it make" is `match` over `tag:sound`; "where does it live
 by `habitat`; "move like this animal" is `tpr` with the prompt `{tag:move}`. `quiz` is the
 same idea for guessing: `ask: "tag:thing"` with `show: "emoji"` is a riddle — *"a plate 🍽️"*
 → tap the circle — and `ask: "emoji"` with `show: "en"` is the same exercise the other way
-round, naming the shape you can see.
+round, naming the shape you can see. Add `"picture": true` when the prompt is a sentence
+several words could complete — *I can ____ fast.* — and the item's picture appears above it to
+settle which one is meant; it is refused when `ask` or `show` is already `emoji`.
 
 `hotspot` is the one block that needs something the lesson cannot supply: the **drawing**.
 A lesson names a `scene` the app carries — `body` is the only one so far — and gives each of
@@ -297,7 +299,7 @@ about English, not about any one item, so there is nothing to render them from.
 
 ### How long is a lesson?
 
-**A sitting introduces at most five new words** — but which sitting today is, is the
+**A sitting introduces at most six new words**, the size of the teacher's own halves — but which sitting today is, is the
 teacher's to say, not the file's. A topic is one file that declares its **parts**, and she
 picks the size when she opens it: each part, or the whole topic.
 
@@ -313,7 +315,7 @@ picks the size when she opens it: each part, or the whole topic.
 Two rules make one authored block serve every size:
 
 - **A part carries the words of the parts before it and teaches only its own.** So
-  `{"select":"new"}` is that part's five words, while `{"select":"all"}` is everything the
+  `{"select":"new"}` is that part's own words, while `{"select":"all"}` is everything the
   sitting carries — which for a later part is more, and is what lets it revise.
 - **A block may name the parts it belongs to**, with `"only": ["wild"]`. A block that names
   none belongs to every sitting. This is how a revision exercise stays out of the sitting
@@ -326,7 +328,7 @@ Talk keeps, for the whole lesson, the exercises the teacher's own halves did not
 the same reason no part may be called `all`.
 
 A topic short enough for one sitting declares no `parts`, offers nothing to choose, and
-opens as one lesson — exactly as every lesson did before. Each part is capped at five words
+opens as one lesson — exactly as every lesson did before. Each part is capped at six words
 by `tests/lesson-length.test.ts`; the whole-topic choice is deliberately exempt, because
 that is the teacher saying this child has met these words before.
 
